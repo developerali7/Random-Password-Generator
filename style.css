@@ -1,6 +1,5 @@
 body{
     text-align: center;
-    /* background-color: #106EBE; */
     background-image: linear-gradient(to bottom, blue, hsl(240, 100%, 70%));
     font-family: cursive;
     font-size: large;
@@ -23,10 +22,6 @@ body{
     align-items: center;
     gap: 10px;
 }
-
-/* #lenglabel{
-    margin-bottom: 0;
-} */
 
 .passInputDiv input {
     padding: 10px 60px;
@@ -107,7 +102,6 @@ body{
     }
     
     .inputDiv {
-        /* Arrange character options vertically on small screens */
         display: flex;
         flex-direction: column;
         align-items: flex-start;
@@ -124,8 +118,6 @@ body{
         margin-bottom: 10px;
     }
 
-    /* Wrap the radio button and label pair in a div or just use br for a simple vertical stack if preferred, 
-    but for cleaner code, adjusting the flow of the existing elements is better: */
     .inputDiv label {
         display: block;
         margin-bottom: 8px;
@@ -135,7 +127,6 @@ body{
         margin-right: 8px;
     }
 
-    /* Target the password display */
     #randomPassword {
         font-size: large;
     }
