@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mainDiv">
+        <div class="passInputDiv">
+            <label for="passwordLength" id="lengLabel">Enter length of your password</label>
+            <input id="passwordLength" type="number">
+            <button id="generateBtn">Generate Password</button>
+        </div>
+
+        <div class="inputDiv">
+            <h3>Choose which Characters shall be included in your password:</h3>
+            <input type="radio" id="lowerChars">
+            <label for="lowerChars">Lower characters</label>
+            <input type="radio" id="upperChars">
+            <label for="upperChars">Upper characters</label>
+            <input type="radio" id="numbers">
+            <label for="numbers">Numbers</label>
+            <input type="radio" id="symbols">
+            <label for="symbols">Symbols</label>
+        </div>
+    </div>
+    <div>
+        <p id="randomPassword"></p>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+body{
+    text-align: center;
+    /* background-color: #106EBE; */
+    background-image: linear-gradient(to bottom, blue, hsl(240, 100%, 70%));
+    font-family: cursive;
+    font-size: large;
+    min-height: 100dvh;
+    overflow: hidden;
+    padding: 20px;
+}
+
+.mainDiv {
+    text-align: center;
+    padding: 20px 30px;
+    margin-top: 10%;
+    border-radius: 30px;
+    display: inline-block;
+}
+
+.passInputDiv{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+/* #lenglabel{
+    margin-bottom: 0;
+} */
+
+.passInputDiv input {
+    padding: 10px 60px;
+    border-radius: 20px;
+    font-size: medium;
+    max-width: 200px;
+    text-align: center;
+}
+
+#generateBtn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    text-align: center;
+    background-color: hsl(0, 93%, 57%);
+    cursor: pointer;
+    font-size: medium;
+    color: white;
+    transition: all 0.3s;
+}
+
+#generateBtn:hover {
+    background-color: hsl(0, 93%, 48%);
+}
+
+#generateBtn:active {
+    transform: scale(0.9);
+}
+
+.inputDiv {
+    margin-top: 20px;
+}
+
+.inputDiv h3 {
+    margin-bottom: 15px;
+}
+
+.inputDiv input {
+    accent-color: rgb(1, 232, 249);
+    margin-right: 5px;
+}
+
+.inputDiv label {
+    margin-right: 15px;
+}
+
+#randomPassword {
+    margin-top: 20px;
+    font-size: x-large;
+    font-weight: bold;
+    color: white;
+    text-shadow: 1px 1px 2px black;
+}
+
+@media screen and (max-width: 600px) {
+    body {
+        font-size: medium;
+        padding: 10px;
+    }
+
+    .mainDiv {
+        margin-top: 5%;
+        padding: 15px;
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .passInputDiv input#passwordLength {
+        padding: 8px 30px;
+        max-width: 150px;
+        font-size: small;
+    }
+
+    .mainDiv button {
+        padding: 8px 15px;
+        font-size: small;
+    }
+    
+    .inputDiv {
+        /* Arrange character options vertically on small screens */
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 15px;
+        padding-left: 10%;
+    }
+
+    .inputDiv label {
+        margin-right: 0;
+        margin-bottom: 5px;
+    }
+
+    .inputDiv div {
+        margin-bottom: 10px;
+    }
+
+    /* Wrap the radio button and label pair in a div or just use br for a simple vertical stack if preferred, 
+    but for cleaner code, adjusting the flow of the existing elements is better: */
+    .inputDiv label {
+        display: block;
+        margin-bottom: 8px;
+    }
+    
+    .inputDiv input[type="radio"] {
+        margin-right: 8px;
+    }
+
+    /* Target the password display */
+    #randomPassword {
+        font-size: large;
+    }
+}
