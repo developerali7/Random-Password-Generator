@@ -29,6 +29,7 @@ body{
     font-size: medium;
     max-width: 200px;
     text-align: center;
+    border: none;
 }
 
 #generateBtn {
@@ -61,11 +62,14 @@ body{
 
 .inputDiv input {
     accent-color: rgb(1, 232, 249);
-    margin-right: 5px;
+    margin-right: 10px;
+    vertical-align: middle;
 }
 
-.inputDiv label {
-    margin-right: 15px;
+.radioOption {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
 }
 
 #randomPassword {
@@ -90,7 +94,7 @@ body{
         margin-right: auto;
     }
 
-    .passInputDiv input#passwordLength {
+    .passInputDiv input {
         padding: 8px 30px;
         max-width: 150px;
         font-size: small;
@@ -100,31 +104,15 @@ body{
         padding: 8px 15px;
         font-size: small;
     }
-    
-    .inputDiv {
+
+    .radioOption {
         display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-        margin-top: 15px;
-        padding-left: 10%;
+        align-items: center;
+        margin-bottom: 12px;
     }
 
-    .inputDiv label {
-        margin-right: 0;
-        margin-bottom: 5px;
-    }
-
-    .inputDiv div {
-        margin-bottom: 10px;
-    }
-
-    .inputDiv label {
-        display: block;
-        margin-bottom: 8px;
-    }
-    
-    .inputDiv input[type="radio"] {
-        margin-right: 8px;
+    .radioOption input {
+        margin-right: 10px;
     }
 
     #randomPassword {
